@@ -1,0 +1,53 @@
+/* ============================ Les 2 propositions retenues — règle 60-30-10 ============================
+   60 % dominante  : fonds de page, en-tête, la plupart des sections
+   30 % secondaire : compte à rebours, sections « Programme » et « Galerie », pied de page
+   10 % accent     : boutons, esperluette, heures, puces, ornements, liens actifs
+   ============================================================================================ */
+
+/* ---------- 1 · CLASSIQUE — 60 ivoire · 30 sable · 10 or ---------- */
+[data-theme="classique"] {
+  --c60: #faf7f2; --t60: #3d3a35;
+  --c30: #e8dcc6; --t30: #3d3a35;
+  --c10: #8f6a2e; --t10: #ffffff;
+  --a30: #7f5c27;
+  --accent-dark: #8a6530;
+  --line: #e4d9c8; --line30: #cdbb9c;
+  --card-bg: #ffffff; --card-border: 1px solid #efe6d8; --card-shadow: 0 10px 30px rgba(120, 95, 55, .07);
+  --input-bg: #fffdf9;
+  --ph-bg: linear-gradient(135deg, #efe6d6, #e3d3b6); --ph30: linear-gradient(135deg, #f6efe3, #efe3cd);
+  --hero-bg: radial-gradient(ellipse at center, #fffdf8 0%, var(--c60) 70%);
+  --font-title: "Cormorant Garamond", serif; --font-body: "Montserrat", sans-serif; --font-script: "Great Vibes", cursive;
+  --font-names: "Great Vibes", cursive;
+  --radius: 4px; --radius-btn: 0; --radius-input: 2px; --radius-photo: 200px 200px 4px 4px;
+  --title-ornament: "✦ ✦ ✦";
+}
+[data-theme="classique"] .hero__deco {
+  inset: 5rem 2rem 2rem; border: 1px solid var(--c10); outline: 1px solid var(--c10); outline-offset: 8px; opacity: .5;
+}
+@media (max-width: 600px) { [data-theme="classique"] .hero__deco { inset: 4.5rem 1rem 1rem; } }
+
+/* ---------- 2 · NATURE — 60 crème · 30 sauge · 10 terracotta ---------- */
+[data-theme="nature"] {
+  --c60: #f5f0e6; --t60: #3f4a3a;
+  --c30: #5f7351; --t30: #f5f0e6;
+  --c10: #a5523a; --t10: #ffffff;
+  --a30: #f4c3a4;
+  --accent-dark: #5f7351;
+  --line: #d9d0bd; --line30: #879975;
+  --card-bg: #fbf8f1; --card-border: 1px solid #e6dcc8; --card-shadow: 0 8px 24px rgba(80, 90, 60, .08);
+  --input-bg: #ffffff;
+  --ph-bg: linear-gradient(160deg, #dfe5d3, #c9d3b8); --ph30: linear-gradient(160deg, #7a8d69, #6c7f5c);
+  --hero-bg: linear-gradient(180deg, #ecefe2 0%, var(--c60) 100%);
+  --font-title: "Playfair Display", serif; --font-body: "Poppins", sans-serif; --font-script: "Playfair Display", serif;
+  --title-weight: 500;
+  --radius: 22px; --radius-btn: 999px; --radius-input: 12px; --radius-photo: 58% 42% 52% 48% / 44% 54% 46% 56%;
+  --title-ornament: "❦";
+}
+[data-theme="nature"] .hero__names { font-style: italic; }
+[data-theme="nature"] .hero__deco::before, [data-theme="nature"] .hero__deco::after {
+  content: ""; position: absolute; border-radius: 50%; filter: blur(2px); opacity: .5;
+}
+[data-theme="nature"] .hero__deco::before { width: 46vmax; height: 46vmax; left: -14vmax; top: -12vmax; background: radial-gradient(circle, #c9d3b8 0%, transparent 70%); }
+[data-theme="nature"] .hero__deco::after { width: 40vmax; height: 40vmax; right: -12vmax; bottom: -14vmax; background: radial-gradient(circle, #ecc9b5 0%, transparent 70%); }
+[data-theme="nature"] .gallery__item { border-radius: 22px; }
+[data-theme="nature"] .gallery__item:nth-child(3n+2) { border-radius: 120px 22px 22px 22px; }

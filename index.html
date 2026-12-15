@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="classique">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Notre mariage</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;600&family=Inter:wght@300;400;600;800&family=DM+Serif+Display:ital@0;1&family=Playfair+Display:ital,wght@0,500;1,500&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/themes.css" />
+</head>
+<body>
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__logo" data-bind="initials">A &amp; B</a>
+    <button class="nav__burger" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="nav__links">
+      <a href="#histoire" data-i18n="nav.story"></a>
+      <a href="#programme" data-i18n="nav.program"></a>
+      <a href="#infos" data-i18n="nav.infos"></a>
+      <a href="#rsvp" data-i18n="nav.rsvp"></a>
+      <a href="#cadeaux" data-i18n="nav.gifts"></a>
+      <a href="#galerie" data-i18n="nav.gallery"></a>
+      <a href="#direct" data-i18n="nav.live"></a>
+    </nav>
+    <div class="lang">
+      <button data-lang="fr">FR</button><span>|</span><button data-lang="en">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- EN-TÊTE -->
+    <section class="hero" id="top">
+      <div class="hero__deco" aria-hidden="true"></div>
+      <div class="hero__inner reveal">
+        <p class="hero__kicker" data-i18n="hero.kicker"></p>
+        <h1 class="hero__names">
+          <span data-bind="first"></span>
+          <span class="amp">&amp;</span>
+          <span data-bind="second"></span>
+        </h1>
+        <p class="hero__date" data-bind="dateLong"></p>
+        <p class="hero__place" data-bind="venueName"></p>
+        <a href="#rsvp" class="btn" data-i18n="hero.cta"></a>
+      </div>
+    </section>
+
+    <!-- COMPTE À REBOURS -->
+    <section class="countdown reveal">
+      <p class="countdown__title" data-i18n="count.title"></p>
+      <div class="countdown__grid" id="countdown">
+        <div><b id="cd-d">00</b><span data-i18n="count.days"></span></div>
+        <div><b id="cd-h">00</b><span data-i18n="count.hours"></span></div>
+        <div><b id="cd-m">00</b><span data-i18n="count.minutes"></span></div>
+        <div><b id="cd-s">00</b><span data-i18n="count.seconds"></span></div>
+      </div>
+      <p class="countdown__done" id="cd-done" hidden data-i18n="count.done"></p>
+    </section>
+
+    <!-- HISTOIRE -->
+    <section class="section story" id="histoire">
+      <span class="section__num">01</span>
+      <h2 class="section__title reveal" data-i18n="story.title"></h2>
+      <div class="story__grid reveal">
+        <div class="story__photo ph" aria-hidden="true"><span>♡</span></div>
+        <div class="story__text">
+          <p class="story__since"><span data-i18n="story.since"></span> <b data-bind="since"></b></p>
+          <p data-i18n="story.text"></p>
+          <blockquote data-i18n="story.quote"></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMME -->
+    <section class="section section--alt program" id="programme">
+      <span class="section__num">02</span>
+      <h2 class="section__title reveal" data-i18n="program.title"></h2>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <!-- INFOS -->
+    <section class="section infos" id="infos">
+      <span class="section__num">03</span>
+      <h2 class="section__title reveal" data-i18n="infos.title"></h2>
+      <div class="infos__grid">
+        <div class="card reveal">
+          <h3 data-i18n="infos.place"></h3>
+          <p><b data-bind="venueName"></b><br /><span data-bind="venueAddress"></span></p>
+          <a class="btn btn--ghost" id="maps-link" target="_blank" rel="noopener" data-i18n="infos.map"></a>
+        </div>
+        <div class="card reveal">
+          <h3 data-i18n="infos.dress"></h3>
+          <p data-i18n="infos.dressText"></p>
+          <div class="swatches" id="swatches"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP -->
+    <section class="section rsvp" id="rsvp">
+      <span class="section__num">04</span>
+      <h2 class="section__title reveal" data-i18n="rsvp.title"></h2>
+      <p class="rsvp__deadline reveal"><span data-i18n="rsvp.deadline"></span> <b data-bind="deadline"></b></p>
+      <form class="form reveal" id="rsvp-form" novalidate>
+        <label><span data-i18n="rsvp.name"></span><input name="name" required autocomplete="name" /></label>
+        <div class="form__row">
+          <label><span data-i18n="rsvp.email"></span><input name="email" type="email" required autocomplete="email" /></label>
+          <label><span data-i18n="rsvp.phone"></span><input name="phone" type="tel" autocomplete="tel" /></label>
+        </div>
+        <fieldset>
+          <legend data-i18n="rsvp.attend"></legend>
+          <label class="radio"><input type="radio" name="attending" value="yes" checked /><span data-i18n="rsvp.yes"></span></label>
+          <label class="radio"><input type="radio" name="attending" value="no" /><span data-i18n="rsvp.no"></span></label>
+        </fieldset>
+        <div class="form__row" id="attend-only">
+          <label><span data-i18n="rsvp.guests"></span><input name="guests" type="number" min="1" max="10" value="1" /></label>
+          <label><span data-i18n="rsvp.diet"></span><input name="diet" /></label>
+        </div>
+        <label><span data-i18n="rsvp.message"></span><textarea name="message" rows="4"></textarea></label>
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" />
+        <button class="btn" type="submit" data-i18n="rsvp.send"></button>
+        <p class="form__status" id="rsvp-status" role="status"></p>
+      </form>
+    </section>
+
+    <!-- CADEAUX -->
+    <section class="section gifts" id="cadeaux">
+      <span class="section__num">05</span>
+      <h2 class="section__title reveal" data-i18n="gifts.title"></h2>
+      <p class="section__lead reveal" data-i18n="gifts.text"></p>
+      <div class="gifts__grid" id="gifts"></div>
+    </section>
+
+    <!-- GALERIE -->
+    <section class="section section--alt gallery" id="galerie">
+      <span class="section__num">06</span>
+      <h2 class="section__title reveal" data-i18n="gallery.title"></h2>
+      <div class="gallery__grid" id="gallery"></div>
+    </section>
+
+    <!-- DIRECT -->
+    <section class="section live" id="direct">
+      <span class="section__num">07</span>
+      <h2 class="section__title reveal" data-i18n="live.title"></h2>
+      <p class="section__lead reveal" data-i18n="live.text"></p>
+      <div class="live__btns reveal">
+        <a class="btn" id="live-stream" target="_blank" rel="noopener" data-i18n="live.stream"></a>
+        <a class="btn btn--ghost" id="live-replay" target="_blank" rel="noopener" data-i18n="live.replay"></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__names" data-bind="initials"></p>
+    <p data-i18n="footer.thanks"></p>
+    <p class="footer__date" data-bind="dateShort"></p>
+  </footer>
+
+  <!-- Visionneuse photo -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" aria-label="Fermer">×</button>
+    <button class="lightbox__prev" aria-label="Précédente">‹</button>
+    <div class="lightbox__img" id="lightbox-img"></div>
+    <button class="lightbox__next" aria-label="Suivante">›</button>
+  </div>
+
+  <!-- Sélecteur de propositions (à masquer en production via config) -->
+  <div class="switcher" id="switcher" hidden>
+    <p>Proposition</p>
+    <button data-theme="classique">1 · Classique</button>
+    <button data-theme="nature">2 · Nature</button>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
