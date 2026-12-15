@@ -234,3 +234,22 @@ blockquote { font-family: var(--font-title); font-style: italic; font-size: 1.4r
   --line: var(--line30); --ph-bg: var(--ph30);
 }
 .countdown, .footer { --accent: var(--a30); }
+
+/* ---------- Anti-débordement horizontal (tous navigateurs, y compris anciens Safari iOS / navigateurs intégrés) ---------- */
+html, body { overflow-x: hidden; }
+@supports (overflow: clip) { html, body { overflow-x: clip; } }
+@media (max-width: 700px) {
+  .section, .countdown, .footer { overflow: hidden; }
+}
+
+/* Compte à rebours compact sur petits écrans */
+@media (max-width: 480px) {
+  .countdown { padding: 2.5rem .75rem; }
+  .countdown__grid { gap: .45rem; }
+  .countdown__grid div { min-width: 0; flex: 1 1 0; max-width: 5.2rem; padding-left: .3rem !important; padding-right: .3rem !important; }
+  .countdown__grid b { font-size: 1.9rem; }
+  .countdown__grid span { font-size: .58rem; letter-spacing: .08em; }
+}
+@media (max-width: 360px) {
+  .countdown__grid span { font-size: .52rem; letter-spacing: .04em; }
+}
