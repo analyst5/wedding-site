@@ -4,12 +4,12 @@
    10 % accent     : boutons, esperluette, heures, puces, ornements, liens actifs
    ============================================================================================ */
 
-/* ---------- 1 · CLASSIQUE — 60 blanc · 30 bordeaux · 10 or ---------- */
+/* ---------- 1 · CLASSIQUE — 60 blanc · 30 bordeaux · 10 bordeaux vin (sans doré) ---------- */
 [data-theme="classique"] {
   --c60: #fffdfb; --t60: #3b2328;
   --c30: #6e1f30; --t30: #fdf6f3;
-  --c10: #8f6a2e; --t10: #ffffff;
-  --a30: #e5c88f;
+  --c10: #9b3349; --t10: #ffffff;
+  --a30: #f3cdd5;
   --accent-dark: #6e1f30;
   --line: #f0e2e4; --line30: rgba(253, 246, 243, .22);
   --card-bg: #ffffff; --card-border: 1px solid #f3e6e8; --card-shadow: 0 10px 30px rgba(110, 31, 48, .07);
@@ -23,12 +23,12 @@
 }
 /* Cadre arrondi + ornements d'angle */
 [data-theme="classique"] .hero__deco {
-  inset: 5rem 2rem 2rem; border: 1px solid rgba(143, 106, 46, .45); border-radius: 36px;
-  outline: 1px solid rgba(143, 106, 46, .25); outline-offset: 10px; overflow: visible;
+  inset: 5rem 2rem 2rem; border: 1px solid rgba(155, 51, 73, .45); border-radius: 36px;
+  outline: 1px solid rgba(155, 51, 73, .25); outline-offset: 10px; overflow: visible;
 }
 [data-theme="classique"] .hero__deco::before, [data-theme="classique"] .hero__deco::after {
   content: ""; position: absolute; width: 120px; height: 120px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='%238f6a2e' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg id='h'%3E%3Cpath d='M24.5 24.5 C32 17 42 14 56 14 L66 14'/%3E%3Cpath d='M40 15 C42 7 52 4 57 8 C61 12 57 17 53 15 C51 14 52 11 54 12'/%3E%3Cpath d='M58 14 C64 10 72 10 76 14 C72 18 64 18 58 14Z' fill='%238f6a2e' fill-opacity='.15'/%3E%3Ccircle cx='84' cy='14' r='1.3' fill='%238f6a2e' stroke='none'/%3E%3Ccircle cx='91' cy='14' r='.9' fill='%238f6a2e' stroke='none'/%3E%3C/g%3E%3Cuse href='%23h' transform='matrix%280 1 1 0 0 0%29'/%3E%3Ccircle cx='24.5' cy='24.5' r='4.6' fill='%23fffdfb' stroke-opacity='.6'/%3E%3Ccircle cx='24.5' cy='24.5' r='2' fill='%238f6a2e' stroke='none'/%3E%3C/svg%3E") center / contain no-repeat;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='%239b3349' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg id='h'%3E%3Cpath d='M24.5 24.5 C32 17 42 14 56 14 L66 14'/%3E%3Cpath d='M40 15 C42 7 52 4 57 8 C61 12 57 17 53 15 C51 14 52 11 54 12'/%3E%3Cpath d='M58 14 C64 10 72 10 76 14 C72 18 64 18 58 14Z' fill='%239b3349' fill-opacity='.15'/%3E%3Ccircle cx='84' cy='14' r='1.3' fill='%239b3349' stroke='none'/%3E%3Ccircle cx='91' cy='14' r='.9' fill='%239b3349' stroke='none'/%3E%3C/g%3E%3Cuse href='%23h' transform='matrix%280 1 1 0 0 0%29'/%3E%3Ccircle cx='24.5' cy='24.5' r='4.6' fill='%23fffdfb' stroke-opacity='.6'/%3E%3Ccircle cx='24.5' cy='24.5' r='2' fill='%239b3349' stroke='none'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 [data-theme="classique"] .hero__deco::before { top: -14px; left: -14px; }
 [data-theme="classique"] .hero__deco::after { bottom: -14px; right: -14px; transform: rotate(180deg); }
@@ -43,7 +43,7 @@
 [data-theme="classique"] .hero__inner::before, [data-theme="classique"] .hero__inner::after {
   content: ""; position: absolute; top: 50%; left: 50%; z-index: -1;
   width: min(46vw, 420px); aspect-ratio: 1; border-radius: 50%;
-  border: 1px solid rgba(143, 106, 46, .16);
+  border: 1px solid rgba(155, 51, 73, .16);
   box-shadow: inset 0 0 0 10px rgba(240, 222, 225, .35);
 }
 [data-theme="classique"] .hero__inner { isolation: isolate; }
@@ -56,10 +56,10 @@
   content: ""; position: absolute; z-index: -1; border-radius: 50%; pointer-events: none;
 }
 [data-theme="classique"] .story::before { width: 260px; height: 260px; left: -90px; top: 120px; background: radial-gradient(circle, rgba(244, 226, 229, .8), transparent 70%); }
-[data-theme="classique"] .story::after { width: 140px; height: 140px; right: 2%; bottom: 60px; border: 1px solid rgba(143, 106, 46, .18); }
+[data-theme="classique"] .story::after { width: 140px; height: 140px; right: 2%; bottom: 60px; border: 1px solid rgba(155, 51, 73, .18); }
 [data-theme="classique"] .rsvp::before { width: 320px; height: 320px; right: -120px; top: 40px; background: radial-gradient(circle, rgba(244, 226, 229, .75), transparent 70%); }
-[data-theme="classique"] .rsvp::after { width: 180px; height: 180px; left: -40px; bottom: 80px; border: 1px solid rgba(143, 106, 46, .16); }
-[data-theme="classique"] .program::after { width: 220px; height: 220px; right: 4%; top: 70px; border: 1px solid rgba(229, 200, 143, .25); }
+[data-theme="classique"] .rsvp::after { width: 180px; height: 180px; left: -40px; bottom: 80px; border: 1px solid rgba(155, 51, 73, .16); }
+[data-theme="classique"] .program::after { width: 220px; height: 220px; right: 4%; top: 70px; border: 1px solid rgba(243, 205, 213, .25); }
 [data-theme="classique"] .gifts::before { width: 240px; height: 240px; left: 6%; top: 30px; background: radial-gradient(circle, rgba(244, 226, 229, .8), transparent 70%); }
 
 /* Cartes : coin orné */
@@ -71,27 +71,27 @@
 
 /* Compte à rebours : chiffres dans des arches */
 [data-theme="classique"] .countdown__grid div {
-  background: rgba(255, 255, 255, .07); border: 1px solid rgba(229, 200, 143, .45);
+  background: rgba(255, 255, 255, .07); border: 1px solid rgba(243, 205, 213, .45);
   border-radius: 999px 999px 18px 18px; padding: 1.2rem 1rem .9rem;
 }
 
 /* Boutons : pilule, dégradé or discret, fin filet intérieur */
 [data-theme="classique"] .btn {
   padding: 1em 2.4em;
-  background: linear-gradient(135deg, #8f6a2e, #7d5c27);
+  background: linear-gradient(135deg, #9b3349, #7a2337);
   outline: 1px solid rgba(255, 255, 255, .45); outline-offset: -5px;
-  box-shadow: 0 4px 14px rgba(143, 106, 46, .2);
+  box-shadow: 0 4px 14px rgba(155, 51, 73, .2);
 }
 [data-theme="classique"] .btn:hover {
-  background: linear-gradient(135deg, #866428, #7d5c27);
-  box-shadow: 0 8px 20px rgba(143, 106, 46, .28);
+  background: linear-gradient(135deg, #8c2a3f, #6e1f30);
+  box-shadow: 0 8px 20px rgba(155, 51, 73, .28);
 }
 [data-theme="classique"] .btn--ghost {
   background: transparent; color: var(--accent); box-shadow: none;
-  outline-color: rgba(143, 106, 46, .3);
+  outline-color: rgba(155, 51, 73, .3);
 }
 [data-theme="classique"] .btn--ghost:hover {
-  background: linear-gradient(135deg, #8f6a2e, #7d5c27); color: var(--on-accent);
+  background: linear-gradient(135deg, #9b3349, #7a2337); color: var(--on-accent);
   outline-color: rgba(255, 255, 255, .45);
 }
 
