@@ -18,13 +18,94 @@
   --hero-bg: radial-gradient(ellipse at center, #fffdf8 0%, var(--c60) 70%);
   --font-title: "Cormorant Garamond", serif; --font-body: "Montserrat", sans-serif; --font-script: "Great Vibes", cursive;
   --font-names: "Great Vibes", cursive;
-  --radius: 4px; --radius-btn: 0; --radius-input: 2px; --radius-photo: 200px 200px 4px 4px;
+  --radius: 18px; --radius-btn: 999px; --radius-input: 12px; --radius-photo: 200px 200px 18px 18px;
   --title-ornament: "✦ ✦ ✦";
 }
+/* Cadre arrondi + ornements d'angle */
 [data-theme="classique"] .hero__deco {
-  inset: 5rem 2rem 2rem; border: 1px solid var(--c10); outline: 1px solid var(--c10); outline-offset: 8px; opacity: .5;
+  inset: 5rem 2rem 2rem; border: 1px solid rgba(143, 106, 46, .45); border-radius: 36px;
+  outline: 1px solid rgba(143, 106, 46, .25); outline-offset: 10px; overflow: visible;
 }
-@media (max-width: 600px) { [data-theme="classique"] .hero__deco { inset: 4.5rem 1rem 1rem; } }
+[data-theme="classique"] .hero__deco::before, [data-theme="classique"] .hero__deco::after {
+  content: ""; position: absolute; width: 120px; height: 120px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='%238f6a2e' stroke-width='1.4' stroke-linecap='round'%3E%3Cpath d='M8 112 C8 52 52 8 112 8'/%3E%3Cpath d='M22 112 C22 62 62 22 112 22' opacity='.55'/%3E%3Cpath d='M8 70 C24 68 34 58 36 42 C38 58 48 68 64 70 C48 72 38 82 36 98 C34 82 24 72 8 70Z' fill='%238f6a2e' fill-opacity='.12'/%3E%3Cpath d='M70 8 C68 24 58 34 42 36'/%3E%3Ccircle cx='36' cy='70' r='3' fill='%238f6a2e' stroke='none'/%3E%3Ccircle cx='112' cy='8' r='2.5' fill='%238f6a2e' stroke='none'/%3E%3Ccircle cx='8' cy='112' r='2.5' fill='%238f6a2e' stroke='none'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+[data-theme="classique"] .hero__deco::before { top: -14px; left: -14px; }
+[data-theme="classique"] .hero__deco::after { bottom: -14px; right: -14px; transform: rotate(180deg); }
+@media (max-width: 600px) {
+  [data-theme="classique"] .hero__deco { inset: 4.5rem 1rem 1rem; border-radius: 26px; }
+  [data-theme="classique"] .hero__deco::before, [data-theme="classique"] .hero__deco::after { width: 80px; height: 80px; }
+}
+
+/* Formes : deux anneaux entrelacés derrière les prénoms */
+[data-theme="classique"] .hero__inner::before, [data-theme="classique"] .hero__inner::after {
+  content: ""; position: absolute; top: 50%; left: 50%; z-index: -1;
+  width: min(46vw, 420px); aspect-ratio: 1; border-radius: 50%;
+  border: 1px solid rgba(143, 106, 46, .16);
+  box-shadow: inset 0 0 0 10px rgba(232, 220, 198, .22);
+}
+[data-theme="classique"] .hero__inner { isolation: isolate; }
+[data-theme="classique"] .hero__inner::before { transform: translate(-78%, -55%); }
+[data-theme="classique"] .hero__inner::after { transform: translate(-22%, -45%); }
+
+/* Formes douces dans les sections */
+[data-theme="classique"] .section { isolation: isolate; }
+[data-theme="classique"] .section::before, [data-theme="classique"] .section::after {
+  content: ""; position: absolute; z-index: -1; border-radius: 50%; pointer-events: none;
+}
+[data-theme="classique"] .story::before { width: 260px; height: 260px; left: -90px; top: 120px; background: radial-gradient(circle, rgba(232, 220, 198, .7), transparent 70%); }
+[data-theme="classique"] .story::after { width: 140px; height: 140px; right: 2%; bottom: 60px; border: 1px solid rgba(143, 106, 46, .18); }
+[data-theme="classique"] .rsvp::before { width: 320px; height: 320px; right: -120px; top: 40px; background: radial-gradient(circle, rgba(232, 220, 198, .65), transparent 70%); }
+[data-theme="classique"] .rsvp::after { width: 180px; height: 180px; left: -40px; bottom: 80px; border: 1px solid rgba(143, 106, 46, .16); }
+[data-theme="classique"] .program::after { width: 220px; height: 220px; right: 4%; top: 70px; border: 1px solid rgba(127, 92, 39, .22); }
+[data-theme="classique"] .gifts::before { width: 240px; height: 240px; left: 6%; top: 30px; background: radial-gradient(circle, rgba(232, 220, 198, .7), transparent 70%); }
+
+/* Cartes : coin orné */
+[data-theme="classique"] .card { position: relative; overflow: hidden; }
+[data-theme="classique"] .card::after {
+  content: ""; position: absolute; top: -40px; right: -40px; width: 110px; height: 110px; border-radius: 50%;
+  border: 1px solid rgba(143, 106, 46, .2); box-shadow: 0 0 0 10px rgba(232, 220, 198, .25);
+}
+
+/* Compte à rebours : chiffres dans des arches */
+[data-theme="classique"] .countdown__grid div {
+  background: rgba(250, 247, 242, .55); border: 1px solid rgba(127, 92, 39, .25);
+  border-radius: 999px 999px 18px 18px; padding: 1.2rem 1rem .9rem;
+}
+
+/* Boutons : pilule, double filet intérieur, losanges, motif damassé et reflet au survol */
+[data-theme="classique"] .btn {
+  position: relative; overflow: hidden; isolation: isolate;
+  padding: 1em 2.6em;
+  background:
+    radial-gradient(circle at 25% 30%, rgba(255, 255, 255, .14) 0 1.5px, transparent 2px) 0 0 / 14px 14px,
+    radial-gradient(circle at 75% 80%, rgba(255, 255, 255, .1) 0 1px, transparent 1.5px) 0 0 / 14px 14px,
+    linear-gradient(135deg, #9d7735, var(--c10) 55%, #7a5824);
+  box-shadow: 0 6px 18px rgba(143, 106, 46, .25), inset 0 1px 0 rgba(255, 255, 255, .25);
+}
+[data-theme="classique"] .btn { outline: 1px solid rgba(255, 255, 255, .5); outline-offset: -5px; }
+[data-theme="classique"] .btn::before, [data-theme="classique"] .btn::after {
+  content: "✦"; position: absolute; top: 50%; transform: translateY(-50%); font-size: .65em; opacity: .85;
+}
+[data-theme="classique"] .btn::before { left: 1.1em; }
+[data-theme="classique"] .btn::after { right: 1.1em; }
+[data-theme="classique"] .btn:hover {
+  box-shadow: 0 10px 24px rgba(143, 106, 46, .32), inset 0 1px 0 rgba(255, 255, 255, .3);
+  background:
+    linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, .25) 45%, transparent 60%) -100% 0 / 250% 100% no-repeat,
+    radial-gradient(circle at 25% 30%, rgba(255, 255, 255, .14) 0 1.5px, transparent 2px) 0 0 / 14px 14px,
+    linear-gradient(135deg, #9d7735, var(--c10) 55%, #7a5824);
+  animation: classique-shine 1.1s ease forwards;
+}
+@keyframes classique-shine { to { background-position: 100% 0, 0 0, 0 0; } }
+[data-theme="classique"] .btn--ghost {
+  background: rgba(255, 255, 255, .6); color: var(--accent); box-shadow: none;
+}
+[data-theme="classique"] .btn--ghost { outline: 1px dashed rgba(143, 106, 46, .45); }
+[data-theme="classique"] .btn--ghost:hover { outline-color: rgba(255, 255, 255, .5); outline-style: solid; }
+[data-theme="classique"] .btn--ghost:hover { color: var(--on-accent); animation: none;
+  background: linear-gradient(135deg, #9d7735, var(--c10) 55%, #7a5824); }
+@media (prefers-reduced-motion: reduce) { [data-theme="classique"] .btn:hover { animation: none; } }
 
 /* ---------- 2 · NATURE — 60 crème · 30 sauge · 10 terracotta ---------- */
 [data-theme="nature"] {
@@ -51,3 +132,14 @@
 [data-theme="nature"] .hero__deco::after { width: 40vmax; height: 40vmax; right: -12vmax; bottom: -14vmax; background: radial-gradient(circle, #ecc9b5 0%, transparent 70%); }
 [data-theme="nature"] .gallery__item { border-radius: 22px; }
 [data-theme="nature"] .gallery__item:nth-child(3n+2) { border-radius: 120px 22px 22px 22px; }
+
+/* Classique — mobile : formes ramenées dans l'écran */
+@media (max-width: 700px) {
+  html[data-theme="classique"] { overflow-x: clip; }
+  [data-theme="classique"] .hero__inner::before, [data-theme="classique"] .hero__inner::after { width: 58vw; }
+  [data-theme="classique"] .hero__inner::before { transform: translate(-70%, -55%); }
+  [data-theme="classique"] .hero__inner::after { transform: translate(-30%, -45%); }
+  [data-theme="classique"] .story::before { left: -60px; width: 180px; height: 180px; }
+  [data-theme="classique"] .rsvp::before { right: -60px; width: 200px; height: 200px; }
+  [data-theme="classique"] .rsvp::after { left: -30px; width: 120px; height: 120px; }
+}
