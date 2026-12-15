@@ -73,65 +73,25 @@
   border-radius: 999px 999px 18px 18px; padding: 1.2rem 1rem .9rem;
 }
 
-/* Boutons : pilule, double filet intérieur, losanges, motif damassé et reflet au survol */
+/* Boutons : pilule, dégradé or discret, fin filet intérieur */
 [data-theme="classique"] .btn {
-  position: relative; overflow: hidden; isolation: isolate;
-  padding: 1em 2.6em;
-  background:
-    radial-gradient(circle at 25% 30%, rgba(255, 255, 255, .14) 0 1.5px, transparent 2px) 0 0 / 14px 14px,
-    radial-gradient(circle at 75% 80%, rgba(255, 255, 255, .1) 0 1px, transparent 1.5px) 0 0 / 14px 14px,
-    linear-gradient(135deg, #9d7735, var(--c10) 55%, #7a5824);
-  box-shadow: 0 6px 18px rgba(143, 106, 46, .25), inset 0 1px 0 rgba(255, 255, 255, .25);
+  padding: 1em 2.4em;
+  background: linear-gradient(135deg, #9a7434, var(--c10));
+  outline: 1px solid rgba(255, 255, 255, .45); outline-offset: -5px;
+  box-shadow: 0 4px 14px rgba(143, 106, 46, .2);
 }
-[data-theme="classique"] .btn { outline: 1px solid rgba(255, 255, 255, .5); outline-offset: -5px; }
-[data-theme="classique"] .btn::before, [data-theme="classique"] .btn::after {
-  content: "✦"; position: absolute; top: 50%; transform: translateY(-50%); font-size: .65em; opacity: .85;
-}
-[data-theme="classique"] .btn::before { left: 1.1em; }
-[data-theme="classique"] .btn::after { right: 1.1em; }
 [data-theme="classique"] .btn:hover {
-  box-shadow: 0 10px 24px rgba(143, 106, 46, .32), inset 0 1px 0 rgba(255, 255, 255, .3);
-  background:
-    linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, .25) 45%, transparent 60%) -100% 0 / 250% 100% no-repeat,
-    radial-gradient(circle at 25% 30%, rgba(255, 255, 255, .14) 0 1.5px, transparent 2px) 0 0 / 14px 14px,
-    linear-gradient(135deg, #9d7735, var(--c10) 55%, #7a5824);
-  animation: classique-shine 1.1s ease forwards;
+  background: linear-gradient(135deg, #a67f3c, #9a7434);
+  box-shadow: 0 8px 20px rgba(143, 106, 46, .28);
 }
-@keyframes classique-shine { to { background-position: 100% 0, 0 0, 0 0; } }
 [data-theme="classique"] .btn--ghost {
-  background: rgba(255, 255, 255, .6); color: var(--accent); box-shadow: none;
+  background: transparent; color: var(--accent); box-shadow: none;
+  outline-color: rgba(143, 106, 46, .3);
 }
-[data-theme="classique"] .btn--ghost { outline: 1px dashed rgba(143, 106, 46, .45); }
-[data-theme="classique"] .btn--ghost:hover { outline-color: rgba(255, 255, 255, .5); outline-style: solid; }
-[data-theme="classique"] .btn--ghost:hover { color: var(--on-accent); animation: none;
-  background: linear-gradient(135deg, #9d7735, var(--c10) 55%, #7a5824); }
-@media (prefers-reduced-motion: reduce) { [data-theme="classique"] .btn:hover { animation: none; } }
-
-/* ---------- 2 · NATURE — 60 crème · 30 sauge · 10 terracotta ---------- */
-[data-theme="nature"] {
-  --c60: #f5f0e6; --t60: #3f4a3a;
-  --c30: #5f7351; --t30: #f5f0e6;
-  --c10: #a5523a; --t10: #ffffff;
-  --a30: #f4c3a4;
-  --accent-dark: #5f7351;
-  --line: #d9d0bd; --line30: #879975;
-  --card-bg: #fbf8f1; --card-border: 1px solid #e6dcc8; --card-shadow: 0 8px 24px rgba(80, 90, 60, .08);
-  --input-bg: #ffffff;
-  --ph-bg: linear-gradient(160deg, #dfe5d3, #c9d3b8); --ph30: linear-gradient(160deg, #7a8d69, #6c7f5c);
-  --hero-bg: linear-gradient(180deg, #ecefe2 0%, var(--c60) 100%);
-  --font-title: "Playfair Display", serif; --font-body: "Poppins", sans-serif; --font-script: "Playfair Display", serif;
-  --title-weight: 500;
-  --radius: 22px; --radius-btn: 999px; --radius-input: 12px; --radius-photo: 58% 42% 52% 48% / 44% 54% 46% 56%;
-  --title-ornament: "❦";
+[data-theme="classique"] .btn--ghost:hover {
+  background: linear-gradient(135deg, #9a7434, var(--c10)); color: var(--on-accent);
+  outline-color: rgba(255, 255, 255, .45);
 }
-[data-theme="nature"] .hero__names { font-style: italic; }
-[data-theme="nature"] .hero__deco::before, [data-theme="nature"] .hero__deco::after {
-  content: ""; position: absolute; border-radius: 50%; filter: blur(2px); opacity: .5;
-}
-[data-theme="nature"] .hero__deco::before { width: 46vmax; height: 46vmax; left: -14vmax; top: -12vmax; background: radial-gradient(circle, #c9d3b8 0%, transparent 70%); }
-[data-theme="nature"] .hero__deco::after { width: 40vmax; height: 40vmax; right: -12vmax; bottom: -14vmax; background: radial-gradient(circle, #ecc9b5 0%, transparent 70%); }
-[data-theme="nature"] .gallery__item { border-radius: 22px; }
-[data-theme="nature"] .gallery__item:nth-child(3n+2) { border-radius: 120px 22px 22px 22px; }
 
 /* Classique — mobile : formes ramenées dans l'écran */
 @media (max-width: 700px) {
