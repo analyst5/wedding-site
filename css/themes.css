@@ -16,9 +16,9 @@
   --input-bg: #ffffff;
   --ph-bg: linear-gradient(135deg, #f7ebed, #ecd5da); --ph30: linear-gradient(135deg, #84303f, #6e1f30);
   --hero-bg: radial-gradient(ellipse at center, #ffffff 0%, var(--c60) 70%);
-  --font-title: "Cormorant Garamond", serif; --font-body: "Montserrat", sans-serif; --font-script: "Great Vibes", cursive;
+  --font-title: "Cormorant Garamond", serif; --font-body: "Raleway", sans-serif; --font-script: "Great Vibes", cursive;
   --font-names: "Great Vibes", cursive;
-  --radius: 18px; --radius-btn: 999px; --radius-input: 12px; --radius-photo: 200px 200px 18px 18px;
+  --radius: 18px; --radius-btn: 8px; --radius-input: 12px; --radius-photo: 200px 200px 18px 18px;
   --title-ornament: "✦ ✦ ✦";
 }
 /* Cadre arrondi + ornements d'angle */
@@ -75,13 +75,21 @@
   border-radius: 999px 999px 18px 18px; padding: 1.2rem 1rem .9rem;
 }
 
-/* Boutons : pilule, dégradé or discret, fin filet intérieur */
+/* Boutons : ornements floraux + dégradé */
 [data-theme="classique"] .btn {
-  padding: 1em 2.4em;
+  position: relative;
+  padding: 1em 3em;
   background: linear-gradient(135deg, #9b3349, #7a2337);
   outline: 1px solid rgba(255, 255, 255, .45); outline-offset: -5px;
   box-shadow: 0 4px 14px rgba(155, 51, 73, .2);
 }
+[data-theme="classique"] .btn::before, [data-theme="classique"] .btn::after {
+  content: ""; position: absolute; top: 50%; width: 18px; height: 18px; transform: translateY(-50%);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none'%3E%3Cpath d='M10 3 C7 1 3 2 2 5 C1 8 3 11 6 10 C8 9 7 6 6 6' stroke='%23ffffff' stroke-width='1' stroke-opacity='.6' stroke-linecap='round'/%3E%3Cpath d='M10 3 C13 1 17 2 18 5 C19 8 17 11 14 10 C12 9 13 6 14 6' stroke='%23ffffff' stroke-width='1' stroke-opacity='.6' stroke-linecap='round'/%3E%3Ccircle cx='10' cy='3' r='1.2' fill='%23ffffff' fill-opacity='.5'/%3E%3C/svg%3E") center / contain no-repeat;
+  opacity: .7;
+}
+[data-theme="classique"] .btn::before { left: .6em; }
+[data-theme="classique"] .btn::after { right: .6em; transform: translateY(-50%) scaleX(-1); }
 [data-theme="classique"] .btn:hover {
   background: linear-gradient(135deg, #8c2a3f, #6e1f30);
   box-shadow: 0 8px 20px rgba(155, 51, 73, .28);
@@ -107,9 +115,9 @@
   --input-bg: #ffffff;
   --ph-bg: linear-gradient(160deg, #f4e4e7, #e8cdd3); --ph30: linear-gradient(160deg, #8c3446, #7a2335);
   --hero-bg: linear-gradient(180deg, #f9eef0 0%, var(--c60) 100%);
-  --font-title: "Playfair Display", serif; --font-body: "Poppins", sans-serif; --font-script: "Playfair Display", serif;
+  --font-title: "Playfair Display", serif; --font-body: "Raleway", sans-serif; --font-script: "Playfair Display", serif;
   --title-weight: 500;
-  --radius: 22px; --radius-btn: 999px; --radius-input: 12px; --radius-photo: 58% 42% 52% 48% / 44% 54% 46% 56%;
+  --radius: 22px; --radius-btn: 8px; --radius-input: 12px; --radius-photo: 58% 42% 52% 48% / 44% 54% 46% 56%;
   --title-ornament: "❦";
 }
 [data-theme="nature"] .hero__names { font-style: italic; }
@@ -171,13 +179,21 @@
   background: rgba(255, 255, 255, .07); border: 1px solid rgba(251, 241, 239, .3);
   border-radius: 58% 42% 55% 45% / 48% 56% 44% 52%; padding: 1.2rem 1.1rem .9rem;
 }
-/* Boutons : pilule, terracotta léger, fin filet intérieur */
+/* Boutons : ornements floraux + dégradé vert */
 [data-theme="nature"] .btn {
-  padding: 1em 2.4em;
+  position: relative;
+  padding: 1em 3em;
   background: linear-gradient(135deg, #4f6b4a, #445e40);
   outline: 1px solid rgba(255, 255, 255, .45); outline-offset: -5px;
   box-shadow: 0 4px 14px rgba(79, 107, 74, .22);
 }
+[data-theme="nature"] .btn::before, [data-theme="nature"] .btn::after {
+  content: ""; position: absolute; top: 50%; width: 18px; height: 18px; transform: translateY(-50%);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none'%3E%3Cpath d='M10 3 C7 1 3 2 2 5 C1 8 3 11 6 10 C8 9 7 6 6 6' stroke='%23ffffff' stroke-width='1' stroke-opacity='.6' stroke-linecap='round'/%3E%3Cpath d='M10 3 C13 1 17 2 18 5 C19 8 17 11 14 10 C12 9 13 6 14 6' stroke='%23ffffff' stroke-width='1' stroke-opacity='.6' stroke-linecap='round'/%3E%3Ccircle cx='10' cy='3' r='1.2' fill='%23ffffff' fill-opacity='.5'/%3E%3C/svg%3E") center / contain no-repeat;
+  opacity: .7;
+}
+[data-theme="nature"] .btn::before { left: .6em; }
+[data-theme="nature"] .btn::after { right: .6em; transform: translateY(-50%) scaleX(-1); }
 [data-theme="nature"] .btn:hover { background: linear-gradient(135deg, #557250, #4a6545); box-shadow: 0 8px 20px rgba(79, 107, 74, .3); }
 [data-theme="nature"] .btn--ghost { background: transparent; color: var(--accent); box-shadow: none; outline-color: rgba(79, 107, 74, .35); }
 [data-theme="nature"] .btn--ghost:hover { background: linear-gradient(135deg, #4f6b4a, #445e40); color: var(--on-accent); outline-color: rgba(255, 255, 255, .45); }
