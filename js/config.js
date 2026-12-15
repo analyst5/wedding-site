@@ -32,7 +32,7 @@ window.WEDDING = {
   },
 
   // Code couleur pour les invités
-  dressCode: ["#b08d57", "#f3e9dc", "#6b5b4b"],
+  dressCode: ["#ffffff", "#6e1f30"],
 
   // Photos de la galerie (chemins ou URLs). Vide = vignettes d'exemple.
   gallery: [],
