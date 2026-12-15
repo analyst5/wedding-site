@@ -93,6 +93,32 @@
   outline-color: rgba(255, 255, 255, .45);
 }
 
+/* ---------- 2 · NATURE — 60 crème · 30 sauge · 10 terracotta ---------- */
+[data-theme="nature"] {
+  --c60: #f5f0e6; --t60: #3f4a3a;
+  --c30: #5f7351; --t30: #f5f0e6;
+  --c10: #a5523a; --t10: #ffffff;
+  --a30: #f4c3a4;
+  --accent-dark: #5f7351;
+  --line: #d9d0bd; --line30: #879975;
+  --card-bg: #fbf8f1; --card-border: 1px solid #e6dcc8; --card-shadow: 0 8px 24px rgba(80, 90, 60, .08);
+  --input-bg: #ffffff;
+  --ph-bg: linear-gradient(160deg, #dfe5d3, #c9d3b8); --ph30: linear-gradient(160deg, #7a8d69, #6c7f5c);
+  --hero-bg: linear-gradient(180deg, #ecefe2 0%, var(--c60) 100%);
+  --font-title: "Playfair Display", serif; --font-body: "Poppins", sans-serif; --font-script: "Playfair Display", serif;
+  --title-weight: 500;
+  --radius: 22px; --radius-btn: 999px; --radius-input: 12px; --radius-photo: 58% 42% 52% 48% / 44% 54% 46% 56%;
+  --title-ornament: "❦";
+}
+[data-theme="nature"] .hero__names { font-style: italic; }
+[data-theme="nature"] .hero__deco::before, [data-theme="nature"] .hero__deco::after {
+  content: ""; position: absolute; border-radius: 50%; filter: blur(2px); opacity: .5;
+}
+[data-theme="nature"] .hero__deco::before { width: 46vmax; height: 46vmax; left: -14vmax; top: -12vmax; background: radial-gradient(circle, #c9d3b8 0%, transparent 70%); }
+[data-theme="nature"] .hero__deco::after { width: 40vmax; height: 40vmax; right: -12vmax; bottom: -14vmax; background: radial-gradient(circle, #ecc9b5 0%, transparent 70%); }
+[data-theme="nature"] .gallery__item { border-radius: 22px; }
+[data-theme="nature"] .gallery__item:nth-child(3n+2) { border-radius: 120px 22px 22px 22px; }
+
 /* Classique — mobile : formes ramenées dans l'écran */
 @media (max-width: 700px) {
   html[data-theme="classique"] { overflow-x: clip; }
@@ -102,4 +128,63 @@
   [data-theme="classique"] .story::before { left: -60px; width: 180px; height: 180px; }
   [data-theme="classique"] .rsvp::before { right: -60px; width: 200px; height: 200px; }
   [data-theme="classique"] .rsvp::after { left: -30px; width: 120px; height: 120px; }
+}
+
+/* ---------- Nature : formes organiques, feuillages, boutons sobres ---------- */
+/* Branches feuillues aux angles de l'en-tête */
+[data-theme="nature"] .hero__inner { isolation: isolate; }
+[data-theme="nature"] .hero::after {
+  content: ""; position: absolute; left: 1.5rem; top: 5rem; width: 170px; height: 170px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 130 130' fill='none'%3E%3Cpath d='M8 122 C36 96 64 62 118 10' stroke='%235f7351' stroke-width='1.6' stroke-linecap='round' opacity='.7'/%3E%3Cpath d='M0 0 C7 -9 21 -9 28 0 C21 9 7 9 0 0Z' transform='translate%2826 92%29 rotate%28-60%29' fill='%235f7351' fill-opacity='0.35'/%3E%3Cpath d='M0 0 C7 -9 21 -9 28 0 C21 9 7 9 0 0Z' transform='translate%2830 80%29 rotate%28-140%29' fill='%235f7351' fill-opacity='0.25'/%3E%3Cpath d='M0 0 C7 -9 21 -9 28 0 C21 9 7 9 0 0Z' transform='translate%2846 70%29 rotate%28-50%29' fill='%235f7351' fill-opacity='0.35'/%3E%3Cpath d='M0 0 C7 -9 21 -9 28 0 C21 9 7 9 0 0Z' transform='translate%2852 58%29 rotate%28-130%29' fill='%235f7351' fill-opacity='0.25'/%3E%3Cpath d='M0 0 C7 -9 21 -9 28 0 C21 9 7 9 0 0Z' transform='translate%2866 48%29 rotate%28-45%29' fill='%235f7351' fill-opacity='0.35'/%3E%3Cpath d='M0 0 C7 -9 21 -9 28 0 C21 9 7 9 0 0Z' transform='translate%2874 36%29 rotate%28-125%29' fill='%235f7351' fill-opacity='0.25'/%3E%3Cpath d='M0 0 C7 -9 21 -9 28 0 C21 9 7 9 0 0Z' transform='translate%2888 26%29 rotate%28-40%29' fill='%235f7351' fill-opacity='0.35'/%3E%3Cpath d='M0 0 C7 -9 21 -9 28 0 C21 9 7 9 0 0Z' transform='translate%2896 16%29 rotate%28-120%29' fill='%235f7351' fill-opacity='0.22'/%3E%3Ccircle cx='118' cy='10' r='3' fill='%23a5523a' fill-opacity='.7'/%3E%3C/svg%3E") center / contain no-repeat; pointer-events: none;
+}
+[data-theme="nature"] .hero__deco { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 130 130' fill='none'%3E%3Cpath d='M8 122 C36 96 64 62 118 10' stroke='%235f7351' stroke-width='1.6' stroke-linecap='round' opacity='.7'/%3E%3Cpath d='M0 0 C7 -9 21 -9 28 0 C21 9 7 9 0 0Z' transform='translate%2826 92%29 rotate%28-60%29' fill='%235f7351' fill-opacity='0.35'/%3E%3Cpath d='M0 0 C7 -9 21 -9 28 0 C21 9 7 9 0 0Z' transform='translate%2830 80%29 rotate%28-140%29' fill='%235f7351' fill-opacity='0.25'/%3E%3Cpath d='M0 0 C7 -9 21 -9 28 0 C21 9 7 9 0 0Z' transform='translate%2846 70%29 rotate%28-50%29' fill='%235f7351' fill-opacity='0.35'/%3E%3Cpath d='M0 0 C7 -9 21 -9 28 0 C21 9 7 9 0 0Z' transform='translate%2852 58%29 rotate%28-130%29' fill='%235f7351' fill-opacity='0.25'/%3E%3Cpath d='M0 0 C7 -9 21 -9 28 0 C21 9 7 9 0 0Z' transform='translate%2866 48%29 rotate%28-45%29' fill='%235f7351' fill-opacity='0.35'/%3E%3Cpath d='M0 0 C7 -9 21 -9 28 0 C21 9 7 9 0 0Z' transform='translate%2874 36%29 rotate%28-125%29' fill='%235f7351' fill-opacity='0.25'/%3E%3Cpath d='M0 0 C7 -9 21 -9 28 0 C21 9 7 9 0 0Z' transform='translate%2888 26%29 rotate%28-40%29' fill='%235f7351' fill-opacity='0.35'/%3E%3Cpath d='M0 0 C7 -9 21 -9 28 0 C21 9 7 9 0 0Z' transform='translate%2896 16%29 rotate%28-120%29' fill='%235f7351' fill-opacity='0.22'/%3E%3Ccircle cx='118' cy='10' r='3' fill='%23a5523a' fill-opacity='.7'/%3E%3C/svg%3E") right 1.5rem bottom 1.5rem / 170px 170px no-repeat; }
+/* Galet organique derrière les prénoms */
+[data-theme="nature"] .hero__inner::before {
+  content: ""; position: absolute; z-index: -1; left: 50%; top: 50%;
+  width: min(70vw, 620px); aspect-ratio: 1.35; transform: translate(-50%, -52%);
+  border-radius: 58% 42% 55% 45% / 48% 56% 44% 52%;
+  border: 1px dashed rgba(95, 115, 81, .28);
+  background: radial-gradient(ellipse at center, rgba(255, 255, 255, .45), transparent 70%);
+}
+/* Formes douces dans les sections */
+[data-theme="nature"] .section { isolation: isolate; }
+[data-theme="nature"] .section::before, [data-theme="nature"] .section::after {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  border-radius: 58% 42% 55% 45% / 48% 56% 44% 52%;
+}
+[data-theme="nature"] .story::before { width: 260px; height: 220px; left: -80px; top: 140px; background: rgba(201, 211, 184, .45); }
+[data-theme="nature"] .story::after { width: 150px; height: 130px; right: 3%; bottom: 60px; background: rgba(236, 201, 181, .4); }
+[data-theme="nature"] .program::after { width: 240px; height: 200px; right: 4%; top: 60px; border: 1px dashed rgba(245, 240, 230, .3); }
+[data-theme="nature"] .rsvp::before { width: 320px; height: 270px; right: -110px; top: 40px; background: rgba(201, 211, 184, .4); }
+[data-theme="nature"] .rsvp::after { width: 190px; height: 160px; left: -40px; bottom: 90px; background: rgba(236, 201, 181, .35); }
+[data-theme="nature"] .gifts::before { width: 230px; height: 190px; left: 5%; top: 30px; background: rgba(201, 211, 184, .4); }
+/* Cartes : petites feuilles dans le coin */
+[data-theme="nature"] .card { position: relative; }
+[data-theme="nature"] .card::after {
+  content: ""; position: absolute; top: 10px; right: 12px; width: 54px; height: 54px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cpath d='M0 0 C7 -9 21 -9 28 0 C21 9 7 9 0 0Z' transform='translate%2814 44%29 rotate%28-50%29' fill='%235f7351' fill-opacity='.22'/%3E%3Cpath d='M0 0 C7 -9 21 -9 28 0 C21 9 7 9 0 0Z' transform='translate%2826 46%29 rotate%28-100%29' fill='%23a5523a' fill-opacity='.16'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+/* Compte à rebours : galets */
+[data-theme="nature"] .countdown__grid div {
+  background: rgba(245, 240, 230, .12); border: 1px solid rgba(245, 240, 230, .28);
+  border-radius: 58% 42% 55% 45% / 48% 56% 44% 52%; padding: 1.2rem 1.1rem .9rem;
+}
+/* Boutons : pilule, terracotta léger, fin filet intérieur */
+[data-theme="nature"] .btn {
+  padding: 1em 2.4em;
+  background: linear-gradient(135deg, #b25f45, var(--c10));
+  outline: 1px solid rgba(255, 255, 255, .45); outline-offset: -5px;
+  box-shadow: 0 4px 14px rgba(165, 82, 58, .2);
+}
+[data-theme="nature"] .btn:hover { background: linear-gradient(135deg, #bd6a4f, #b25f45); box-shadow: 0 8px 20px rgba(165, 82, 58, .28); }
+[data-theme="nature"] .btn--ghost { background: transparent; color: var(--accent); box-shadow: none; outline-color: rgba(165, 82, 58, .3); }
+[data-theme="nature"] .btn--ghost:hover { background: linear-gradient(135deg, #b25f45, var(--c10)); color: var(--on-accent); outline-color: rgba(255, 255, 255, .45); }
+/* Mobile */
+@media (max-width: 700px) {
+  html[data-theme="nature"] { overflow-x: clip; }
+  [data-theme="nature"] .hero::after { width: 110px; height: 110px; left: .8rem; top: 4.5rem; }
+  [data-theme="nature"] .hero__deco { background-size: 110px 110px; background-position: right .8rem bottom .8rem; }
+  [data-theme="nature"] .story::before { left: -60px; width: 180px; height: 150px; }
+  [data-theme="nature"] .rsvp::before { right: -60px; width: 200px; height: 170px; }
+  [data-theme="nature"] .rsvp::after { left: -30px; width: 120px; height: 100px; }
 }
