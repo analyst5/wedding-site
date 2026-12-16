@@ -60,7 +60,7 @@ h1, h2, h3 { font-family: var(--font-title); font-weight: var(--title-weight, 40
   color: var(--nav-text);
 }
 .nav.scrolled { background: var(--nav-bg); box-shadow: 0 2px 20px rgba(0,0,0,.08); padding: .6rem 2rem; color: var(--text); }
-.nav__logo { font-family: var(--font-script, var(--font-title)); font-size: 1.6rem; text-decoration: none; white-space: nowrap; letter-spacing: 0; word-spacing: 0; }
+.nav__logo { font-family: var(--font-script, var(--font-title)); font-size: 1.6rem; text-decoration: none; white-space: nowrap; letter-spacing: .04em; word-spacing: .08em; }
 .nav__links { display: flex; gap: 1.4rem; margin-left: auto; }
 .nav__links a { text-decoration: none; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; opacity: .85; }
 .nav__links a:hover { opacity: 1; color: var(--accent); }
@@ -84,7 +84,7 @@ h1, h2, h3 { font-family: var(--font-title); font-weight: var(--title-weight, 40
 .hero__deco { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
 .hero__inner { position: relative; max-width: 900px; }
 .hero__kicker { letter-spacing: .35em; text-transform: uppercase; font-size: .8rem; margin: 0 0 1.5rem; }
-.hero__names { font-family: var(--font-names, var(--font-title)); font-size: clamp(3rem, 9vw, 7rem); display: flex; flex-wrap: wrap; justify-content: center; gap: 0 .25em; }
+.hero__names { font-family: var(--font-names, var(--font-title)); font-size: clamp(3rem, 9vw, 7rem); display: flex; flex-wrap: wrap; justify-content: center; gap: 0 .35em; }
 .hero__names .amp { color: var(--accent); font-style: italic; }
 .hero__date { font-size: 1.15rem; margin: 1.5rem 0 .2rem; }
 .hero__place { opacity: .8; margin: 0 0 2.2rem; }
@@ -183,7 +183,7 @@ blockquote { font-family: var(--font-title); font-style: italic; font-size: 1.4r
 
 /* ---------- Pied de page ---------- */
 .footer { text-align: center; padding: 4rem 1.5rem; background: var(--footer-bg); color: var(--footer-text); }
-.footer__names { font-family: var(--font-script, var(--font-title)); font-size: 2.6rem; margin: 0; letter-spacing: 0; word-spacing: 0; }
+.footer__names { font-family: var(--font-script, var(--font-title)); font-size: 2.6rem; margin: 0; letter-spacing: .04em; word-spacing: .08em; }
 .footer__date { letter-spacing: .3em; font-size: .85rem; opacity: .8; }
 
 /* ---------- Animations ---------- */
