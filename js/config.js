@@ -5,7 +5,7 @@ window.WEDDING = {
   // Proposition de design : "classique" | "nature"
   theme: "classique",
   // Afficher le sélecteur de propositions (mettre false en production)
-  showThemeSwitcher: true,
+  showThemeSwitcher: false,
   // Langue par défaut : "fr" | "en"
   lang: "fr",
 
