@@ -206,3 +206,10 @@
   [data-theme="nature"] .rsvp::before { right: -60px; width: 200px; height: 170px; }
   [data-theme="nature"] .rsvp::after { left: -30px; width: 120px; height: 100px; }
 }
+@media (max-width: 600px) {
+  [data-theme="classique"] .btn, [data-theme="nature"] .btn { padding: .75em 2.2em; }
+  [data-theme="classique"] .btn::before, [data-theme="classique"] .btn::after,
+  [data-theme="nature"] .btn::before, [data-theme="nature"] .btn::after { width: 14px; height: 14px; }
+  [data-theme="classique"] .btn::before, [data-theme="nature"] .btn::before { left: .4em; }
+  [data-theme="classique"] .btn::after, [data-theme="nature"] .btn::after { right: .4em; }
+}

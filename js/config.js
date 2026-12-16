@@ -47,7 +47,7 @@ window.WEDDING = {
   ],
 
   gifts: [
-    { fr: ["Bénin", "Mobile Money : 61 62 38 20 — Medenou-Aiglo Ambroisine"], en: ["Benin", "Mobile Money: 61 62 38 20 — Medenou-Aiglo Ambroisine"] },
+    { fr: ["Bénin", "Mobile Money : 01 61 62 38 20 — Medenou-Aiglo Ambroisine"], en: ["Benin", "Mobile Money: 01 61 62 38 20 — Medenou-Aiglo Ambroisine"] },
     { fr: ["International", "Virement Interac : 873 375 6010"], en: ["International", "Interac transfer: 873 375 6010"] },
   ],
 
