@@ -31,6 +31,8 @@
     };
     $$("[data-bind]").forEach((el) => (el.textContent = binds[el.dataset.bind] ?? ""));
     $$("[data-i18n]").forEach((el) => (el.textContent = t(el.dataset.i18n)));
+    const sinceEl = $(".story__since");
+    if (sinceEl) sinceEl.hidden = !W.since;
     document.title = `${W.couple.first} & ${W.couple.second}`;
 
     $("#timeline").innerHTML = W.program.map((p) => {
@@ -142,9 +144,6 @@
 
   /* ---------------- RSVP ---------------- */
   const form = $("#rsvp-form"), status = $("#rsvp-status");
-  form.addEventListener("change", () => {
-    $("#attend-only").hidden = form.attending.value === "no";
-  });
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     if (!form.checkValidity()) { form.reportValidity(); return; }

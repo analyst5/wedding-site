@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Notre mariage</title>
+  <title>Cosme & Marie</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Raleway:wght@300;400;500;600&family=Inter:wght@300;400;600;800&family=DM+Serif+Display:ital@0;1&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/base.css?v=202612152100" />
-  <link rel="stylesheet" href="css/themes.css?v=202612152100" />
+  <link rel="stylesheet" href="css/base.css?v=202612160100" />
+  <link rel="stylesheet" href="css/themes.css?v=202612160100" />
 </head>
 <body>
   <header class="nav" id="nav">
@@ -91,7 +91,8 @@
         </div>
         <div class="card reveal">
           <h3 data-i18n="infos.dress"></h3>
-          <p data-i18n="infos.dressText"></p>
+          <p class="dress-code-value" data-i18n="infos.dressText"></p>
+          <h3 data-i18n="infos.colorCode"></h3>
           <div class="swatches" id="swatches"></div>
         </div>
       </div>
@@ -102,6 +103,7 @@
       <span class="section__num">04</span>
       <h2 class="section__title reveal" data-i18n="rsvp.title"></h2>
       <p class="rsvp__deadline reveal"><span data-i18n="rsvp.deadline"></span> <b data-bind="deadline"></b></p>
+      <p class="rsvp__nominative reveal" data-i18n="rsvp.nominative"></p>
       <form class="form reveal" id="rsvp-form" novalidate>
         <label><span data-i18n="rsvp.name"></span><input name="name" required autocomplete="name" /></label>
         <div class="form__row">
@@ -113,9 +115,6 @@
           <label class="radio"><input type="radio" name="attending" value="yes" checked /><span data-i18n="rsvp.yes"></span></label>
           <label class="radio"><input type="radio" name="attending" value="no" /><span data-i18n="rsvp.no"></span></label>
         </fieldset>
-        <div class="form__row" id="attend-only">
-          <label><span data-i18n="rsvp.guests"></span><input name="guests" type="number" min="1" max="10" value="1" /></label>
-        </div>
         <label><span data-i18n="rsvp.message"></span><textarea name="message" rows="4"></textarea></label>
         <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" />
         <button class="btn" type="submit" data-i18n="rsvp.send"></button>
@@ -176,8 +175,8 @@
     <source src="audio/wedding-bg.webm" type="audio/webm">
   </audio>
 
-  <script src="js/config.js?v=202612152100"></script>
-  <script src="js/main.js?v=202612152100"></script>
-  <script src="js/music.js?v=202612152300"></script>
+  <script src="js/config.js?v=202612160100"></script>
+  <script src="js/main.js?v=202612160100"></script>
+  <script src="js/music.js?v=202612160100"></script>
 </body>
 </html>

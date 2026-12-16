@@ -9,30 +9,30 @@ window.WEDDING = {
   // Langue par défaut : "fr" | "en"
   lang: "fr",
 
-  couple: { first: "Prénom", second: "Prénom", initials: "A & B" },
+  couple: { first: "Cosme", second: "Marie", initials: "C & M" },
 
   // Date et heure de la cérémonie (heure locale du lieu)
-  date: "2027-06-12T15:00:00",
-  since: "2020",
+  date: "2027-02-06T15:00:00",
+  since: "",
 
   venue: {
-    name: "Nom du lieu de réception",
-    address: "Adresse complète, Ville, Pays",
-    mapsUrl: "https://maps.google.com/?q=Cotonou",
+    name: "Résidence Shékina",
+    address: "Cotonou, Bénin",
+    mapsUrl: "https://maps.google.com/?q=Résidence+Shékina+Cotonou+Bénin",
   },
 
   // Endpoint de formulaire (ex. Formspree : "https://formspree.io/f/xxxxxxx").
   // Vide = mode démo (rien n'est envoyé).
   formEndpoint: "",
-  rsvpDeadline: "2027-05-01",
+  rsvpDeadline: "2027-01-31",
 
   live: {
     stream: "#",   // lien du direct (YouTube, Facebook…)
     replay: "#",
   },
 
-  // Code couleur pour les invités
-  dressCode: ["#ffffff", "#6e1f30"],
+  // Code couleur de l'événement (or et bordeaux)
+  dressCode: ["#d4af37", "#6e1f30"],
 
   // Photos de la galerie (chemins ou URLs). Vide = vignettes d'exemple.
   gallery: [],
@@ -40,16 +40,15 @@ window.WEDDING = {
   heroImage: "",
 
   program: [
-    { time: "15:00", fr: ["Cérémonie", "Échange des consentements et bénédiction."], en: ["Ceremony", "Exchange of vows and blessing."] },
-    { time: "16:30", fr: ["Photos", "Séance photo avec la famille et les amis."], en: ["Photos", "Photo session with family and friends."] },
-    { time: "18:00", fr: ["Cocktail", "Rafraîchissements et animations."], en: ["Cocktail", "Drinks and entertainment."] },
-    { time: "20:00", fr: ["Dîner & soirée", "Dîner, discours et piste de danse."], en: ["Dinner & party", "Dinner, speeches and dancing."] },
+    { time: "15:00", fr: ["Installation", "Mise en place des invités."], en: ["Arrival", "Guest seating and setup."] },
+    { time: "16:00", fr: ["Cérémonie", "Échange des consentements et bénédiction."], en: ["Ceremony", "Exchange of vows and blessing."] },
+    { time: "17:30", fr: ["Réception", "Cocktail et festivités."], en: ["Reception", "Cocktail and festivities."] },
+    { time: "20:00", fr: ["Soirée", "Animation et danse."], en: ["Party", "Entertainment and dancing."] },
   ],
 
   gifts: [
-    { fr: ["Bénin", "Mobile Money : +229 XX XX XX XX (Nom du bénéficiaire)"], en: ["Benin", "Mobile Money: +229 XX XX XX XX (Beneficiary name)"] },
-    { fr: ["International", "Virement : IBAN XXXX XXXX XXXX XXXX"], en: ["International", "Bank transfer: IBAN XXXX XXXX XXXX XXXX"] },
-    { fr: ["Sur place", "Une urne sera à votre disposition lors de la réception."], en: ["On site", "A gift box will be available at the reception."] },
+    { fr: ["Bénin", "Mobile Money : 61 62 38 20 — Medenou-Aiglo Ambroisine"], en: ["Benin", "Mobile Money: 61 62 38 20 — Medenou-Aiglo Ambroisine"] },
+    { fr: ["International", "Virement Interac : 873 375 6010"], en: ["International", "Interac transfer: 873 375 6010"] },
   ],
 
   /* ---------------------------- Textes FR / EN ---------------------------- */
@@ -64,18 +63,19 @@ window.WEDDING = {
       "count.done": "C'est le grand jour !",
       "story.title": "Notre histoire",
       "story.since": "Ensemble depuis",
-      "story.text": "Racontez ici votre rencontre : le lieu, le premier regard, le premier message… Puis les étapes qui vous ont menés jusqu'à ce jour. Deux ou trois paragraphes suffisent pour que vos invités se sentent embarqués dans votre histoire.",
+      "story.text": "Notre histoire sera bientôt racontée ici…",
       "story.quote": "« L'amour est patient, l'amour est bon. »",
       "program.title": "Le programme",
       "infos.title": "Infos pratiques",
       "infos.place": "Le lieu", "infos.map": "Voir la carte",
-      "infos.dress": "Code couleur",
-      "infos.dressText": "Nous serions ravis de vous voir dans ces tons.",
+      "infos.dress": "Dress code",
+      "infos.dressText": "Blanc",
+      "infos.colorCode": "Code couleur",
       "rsvp.title": "Serez-vous des nôtres ?",
       "rsvp.deadline": "Merci de répondre avant le",
+      "rsvp.nominative": "L'invitation est personnelle et nominative.",
       "rsvp.name": "Nom complet", "rsvp.email": "E-mail", "rsvp.phone": "Téléphone",
       "rsvp.attend": "Présence", "rsvp.yes": "Avec joie, je serai là", "rsvp.no": "Malheureusement, je ne pourrai pas venir",
-      "rsvp.guests": "Nombre de personnes (vous compris)",
       "rsvp.message": "Un mot pour les mariés",
       "rsvp.send": "Envoyer ma réponse",
       "rsvp.sending": "Envoi…",
@@ -100,18 +100,19 @@ window.WEDDING = {
       "count.done": "Today is the day!",
       "story.title": "Our story",
       "story.since": "Together since",
-      "story.text": "Tell your story here: where you met, the first look, the first message… then the milestones that led you to this day. Two or three paragraphs are enough to bring your guests along.",
+      "story.text": "Our story will be told here soon…",
       "story.quote": "“Love is patient, love is kind.”",
       "program.title": "The schedule",
       "infos.title": "Practical info",
       "infos.place": "The venue", "infos.map": "View map",
-      "infos.dress": "Dress code colours",
-      "infos.dressText": "We would love to see you in these shades.",
+      "infos.dress": "Dress code",
+      "infos.dressText": "White",
+      "infos.colorCode": "Colour theme",
       "rsvp.title": "Will you join us?",
       "rsvp.deadline": "Kindly reply before",
+      "rsvp.nominative": "This invitation is personal and non-transferable.",
       "rsvp.name": "Full name", "rsvp.email": "Email", "rsvp.phone": "Phone",
       "rsvp.attend": "Attendance", "rsvp.yes": "Joyfully accepts", "rsvp.no": "Regretfully declines",
-      "rsvp.guests": "Number of guests (including you)",
       "rsvp.message": "A note for the couple",
       "rsvp.send": "Send my reply",
       "rsvp.sending": "Sending…",
