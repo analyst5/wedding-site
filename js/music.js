@@ -1,4 +1,4 @@
-/* Musique d'ambiance — compatible mobile (iOS/Android) */
+/* Musique d'ambiance — compatible mobile, pause quand l'onglet est masqué */
 (function () {
   var a = document.getElementById("bg-music");
   if (!a) return;
@@ -6,6 +6,7 @@
   a.setAttribute("playsinline", "");
 
   var started = false;
+  var userPaused = false;
 
   function tryPlay() {
     if (started) return;
@@ -15,8 +16,7 @@
     }
   }
 
-  // Sur mobile, le play() DOIT être dans le handler direct du premier touch/click
-  function onInteraction(e) {
+  function onInteraction() {
     tryPlay();
     if (started) {
       document.removeEventListener("touchstart", onInteraction, true);
@@ -33,6 +33,14 @@
   document.addEventListener("pointerdown", onInteraction, true);
   document.addEventListener("scroll", onInteraction, true);
 
-  // Tentative immédiate (desktop)
+  document.addEventListener("visibilitychange", function () {
+    if (!started) return;
+    if (document.hidden) {
+      if (!a.paused) { a.pause(); userPaused = false; }
+    } else {
+      if (!userPaused) a.play();
+    }
+  });
+
   tryPlay();
 })();
