@@ -63,7 +63,7 @@ window.WEDDING = {
       "count.done": "C'est le grand jour !",
       "story.title": "Notre histoire",
       "story.since": "Ensemble depuis",
-      "story.text": "Nos chemins se sont croisés il y a des années, le temps d'un regard et de quelques sourires. Puis la distance a fait son œuvre, et chacun a poursuivi sa route. Mais certaines histoires refusent de s'effacer. Le destin nous a réunis à nouveau, et ce qui n'était qu'une étincelle est devenu une évidence. Aujourd'hui, c'est main dans la main que nous écrivons la suite.",
+      "story.text": "Nos chemins se sont croisés il y a des années, le temps d'un regard et de quelques sourires. Puis la vie nous a séparés, chacun emporté par son propre chemin. Mais certaines histoires refusent de s'effacer. Le destin nous a réunis à nouveau, et ce qui n'était qu'une étincelle est devenu une évidence. Aujourd'hui, c'est main dans la main que nous écrivons la suite.",
       "story.quote": "« L'amour est patient, l'amour est bon. »",
       "program.title": "Le programme",
       "infos.title": "Infos pratiques",
