@@ -85,7 +85,7 @@ h1, h2, h3 { font-family: var(--font-title); font-weight: var(--title-weight, 40
 .hero__inner { position: relative; max-width: 900px; }
 .hero__kicker { letter-spacing: .35em; text-transform: uppercase; font-size: .8rem; margin: 0 0 1.5rem; }
 .hero__names { font-family: var(--font-names, var(--font-title)); font-size: clamp(3rem, 9vw, 7rem); display: flex; flex-wrap: wrap; justify-content: center; gap: 0 .35em; }
-.hero__names .amp { color: var(--accent); font-style: italic; padding: 0 .15em; }
+.hero__names .amp { color: var(--accent); font-style: italic; padding: 0 .15em 0 0; }
 .hero__date { font-size: 1.15rem; margin: 1.5rem 0 .2rem; }
 .hero__place { opacity: .8; margin: 0 0 2.2rem; }
 
