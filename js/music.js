@@ -36,9 +36,10 @@
   document.addEventListener("visibilitychange", function () {
     if (!started) return;
     if (document.hidden) {
-      if (!a.paused) { a.pause(); userPaused = false; }
+      a.pause();
+      a.currentTime = 0;
     } else {
-      if (!userPaused) a.play();
+      a.play();
     }
   });
 
