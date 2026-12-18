@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Raleway:wght@300;400;500;600&family=Inter:wght@300;400;600;800&family=DM+Serif+Display:ital@0;1&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/base.css?v=202612191304" />
-  <link rel="stylesheet" href="css/themes.css?v=202612191300" />
+  <link rel="stylesheet" href="css/base.css?v=202612192304" />
+  <link rel="stylesheet" href="css/themes.css?v=202612192300" />
 </head>
 <body>
   <header class="nav" id="nav">
@@ -163,6 +163,17 @@
     <button class="lightbox__next" aria-label="Suivante">›</button>
   </div>
 
+  <!-- Popup RSVP confirmation -->
+  <div class="popup-overlay" id="rsvp-popup" hidden>
+    <div class="popup">
+      <button class="popup__close" id="popup-close" aria-label="Fermer">×</button>
+      <p class="popup__icon">💌</p>
+      <p class="popup__text" id="popup-text"></p>
+      <p class="popup__nb" id="popup-nb"></p>
+      <button class="popup__btn btn" id="popup-ok">OK</button>
+    </div>
+  </div>
+
   <!-- Sélecteur de propositions (à masquer en production via config) -->
   <div class="switcher" id="switcher" hidden>
     <p>Proposition</p>
@@ -175,8 +186,8 @@
     <source src="audio/wedding-bg.webm" type="audio/webm">
   </audio>
 
-  <script src="js/config.js?v=202612191300"></script>
-  <script src="js/main.js?v=202612191300"></script>
-  <script src="js/music.js?v=202612191305"></script>
+  <script src="js/config.js?v=202612192300"></script>
+  <script src="js/main.js?v=202612192300"></script>
+  <script src="js/music.js?v=202612192305"></script>
 </body>
 </html>

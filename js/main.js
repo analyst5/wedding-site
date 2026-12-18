@@ -165,9 +165,8 @@
           headers: { "Content-Type": "text/plain" },
           body: JSON.stringify(data),
         });
-        status.textContent = t("rsvp.ok");
-        status.classList.add("ok");
         form.reset();
+        showRsvpPopup(t("rsvp.ok"), t("rsvp.ok.nb"));
       }
     } catch {
       status.textContent = t("rsvp.err");
@@ -176,6 +175,18 @@
       btn.disabled = false; btn.textContent = t("rsvp.send");
     }
   });
+
+  /* ---------------- Popup RSVP ---------------- */
+  var rsvpPopup = $("#rsvp-popup");
+  function showRsvpPopup(text, nb) {
+    $("#popup-text").textContent = text;
+    $("#popup-nb").textContent = nb;
+    rsvpPopup.hidden = false;
+  }
+  function closePopup() { rsvpPopup.hidden = true; }
+  $("#popup-close").addEventListener("click", closePopup);
+  $("#popup-ok").addEventListener("click", closePopup);
+  rsvpPopup.addEventListener("click", function (ev) { if (ev.target === rsvpPopup) closePopup(); });
 
   /* ---------------- Init ---------------- */
   applyTheme(theme);
