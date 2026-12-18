@@ -17,8 +17,8 @@ window.WEDDING = {
 
   venue: {
     name: "Résidence Shékina",
-    address: "Gbêtagbo, Cotonou, Bénin",
-    mapsUrl: "https://maps.google.com/?q=Résidence+Shékina+Gbêtagbo+Cotonou+Bénin",
+    address: "Gbêtagbo, Abomey-Calavi, Bénin",
+    mapsUrl: "https://maps.google.com/?q=Résidence+Shékina+Gbêtagbo+Abomey-Calavi+Bénin",
   },
 
   // Endpoint de formulaire (ex. Formspree : "https://formspree.io/f/xxxxxxx").
@@ -73,7 +73,7 @@ window.WEDDING = {
       "infos.colorCode": "Code couleur",
       "rsvp.title": "Serez-vous des nôtres ?",
       "rsvp.deadline": "Merci de répondre avant le",
-      "rsvp.nominative": "L'invitation est personnelle et nominative.",
+      "rsvp.nominative": "NB : L'INVITATION EST PERSONNELLE, UNIQUE ET NOMINATIVE.",
       "rsvp.name": "Nom complet", "rsvp.email": "E-mail", "rsvp.phone": "Téléphone",
       "rsvp.attend": "Présence", "rsvp.yes": "Avec joie, je serai là", "rsvp.no": "Malheureusement, je ne pourrai pas venir",
       "rsvp.message": "Un mot pour les mariés",
@@ -110,7 +110,7 @@ window.WEDDING = {
       "infos.colorCode": "Colour theme",
       "rsvp.title": "Will you join us?",
       "rsvp.deadline": "Kindly reply before",
-      "rsvp.nominative": "This invitation is personal and non-transferable.",
+      "rsvp.nominative": "NB: THIS INVITATION IS PERSONAL, UNIQUE AND NON-TRANSFERABLE.",
       "rsvp.name": "Full name", "rsvp.email": "Email", "rsvp.phone": "Phone",
       "rsvp.attend": "Attendance", "rsvp.yes": "Joyfully accepts", "rsvp.no": "Regretfully declines",
       "rsvp.message": "A note for the couple",
