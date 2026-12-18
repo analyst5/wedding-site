@@ -144,7 +144,7 @@ blockquote { font-family: var(--font-title); font-style: italic; font-size: 1.4r
 
 /* ---------- RSVP ---------- */
 .rsvp__deadline { text-align: var(--title-align, center); margin: 0 0 .8rem; }
-.rsvp__nominative { text-align: var(--title-align, center); margin: 0 0 2.5rem; font-style: italic; opacity: .85; font-size: .95rem; }
+.rsvp__nominative { text-align: var(--title-align, center); margin: 1.5rem 0 0; font-weight: 700; font-size: .95rem; }
 .dress-code-value { font-size: 1.3rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; margin-bottom: .5rem; }
 .form { max-width: 680px; margin: 0 auto; display: grid; gap: 1.2rem; background: var(--card-bg); border: var(--card-border); border-radius: var(--radius); padding: clamp(1.5rem, 4vw, 3rem); box-shadow: var(--card-shadow); }
 .form__row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }

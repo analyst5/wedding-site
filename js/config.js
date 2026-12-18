@@ -17,8 +17,8 @@ window.WEDDING = {
 
   venue: {
     name: "Résidence Shékina",
-    address: "Cotonou, Bénin",
-    mapsUrl: "https://maps.google.com/?q=Résidence+Shékina+Cotonou+Bénin",
+    address: "Gbêtagbo, Cotonou, Bénin",
+    mapsUrl: "https://maps.google.com/?q=Résidence+Shékina+Gbêtagbo+Cotonou+Bénin",
   },
 
   // Endpoint de formulaire (ex. Formspree : "https://formspree.io/f/xxxxxxx").

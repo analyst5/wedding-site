@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Raleway:wght@300;400;500;600&family=Inter:wght@300;400;600;800&family=DM+Serif+Display:ital@0;1&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/base.css?v=202612160304" />
-  <link rel="stylesheet" href="css/themes.css?v=202612160300" />
+  <link rel="stylesheet" href="css/base.css?v=202612180304" />
+  <link rel="stylesheet" href="css/themes.css?v=202612180300" />
 </head>
 <body>
   <header class="nav" id="nav">
@@ -103,7 +103,6 @@
       <span class="section__num">04</span>
       <h2 class="section__title reveal" data-i18n="rsvp.title"></h2>
       <p class="rsvp__deadline reveal"><span data-i18n="rsvp.deadline"></span> <b data-bind="deadline"></b></p>
-      <p class="rsvp__nominative reveal" data-i18n="rsvp.nominative"></p>
       <form class="form reveal" id="rsvp-form" novalidate>
         <label><span data-i18n="rsvp.name"></span><input name="name" required autocomplete="name" /></label>
         <div class="form__row">
@@ -116,6 +115,7 @@
           <label class="radio"><input type="radio" name="attending" value="no" /><span data-i18n="rsvp.no"></span></label>
         </fieldset>
         <label><span data-i18n="rsvp.message"></span><textarea name="message" rows="4"></textarea></label>
+        <p class="rsvp__nominative" data-i18n="rsvp.nominative"></p>
         <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" />
         <button class="btn" type="submit" data-i18n="rsvp.send"></button>
         <p class="form__status" id="rsvp-status" role="status"></p>
@@ -175,8 +175,8 @@
     <source src="audio/wedding-bg.webm" type="audio/webm">
   </audio>
 
-  <script src="js/config.js?v=202612160300"></script>
-  <script src="js/main.js?v=202612160300"></script>
-  <script src="js/music.js?v=202612160305"></script>
+  <script src="js/config.js?v=202612180300"></script>
+  <script src="js/main.js?v=202612180300"></script>
+  <script src="js/music.js?v=202612180305"></script>
 </body>
 </html>
