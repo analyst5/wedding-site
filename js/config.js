@@ -27,7 +27,7 @@ window.WEDDING = {
   rsvpDeadline: "2027-01-31",
 
   live: {
-    stream: "#",   // lien du direct (YouTube, Facebook…)
+    stream: "https://meet.google.com/kec-sfjc-anb",
     replay: "#",
   },
 
