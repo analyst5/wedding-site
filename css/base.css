@@ -176,7 +176,7 @@ blockquote { font-family: var(--font-title); font-style: italic; font-size: 1.4r
 @keyframes popup-in { from { opacity: 0; transform: scale(.9) translateY(20px); } to { opacity: 1; transform: none; } }
 .popup__close { position: absolute; top: .8rem; right: 1rem; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--c30, #6e1f30); opacity: .6; }
 .popup__close:hover { opacity: 1; }
-.popup__icon { font-size: 3rem; margin: 0 0 1rem; }
+.popup__icon { margin: 0 auto 1rem; display: block; }
 .popup__text { font-family: var(--font-title); font-size: 1.2rem; line-height: 1.6; color: var(--text); margin: 0 0 1.2rem; }
 .popup__nb { font-family: var(--font-title); font-size: 1.1rem; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; color: var(--c30, #6e1f30); margin: 0 0 1.5rem; line-height: 1.5; }
 .popup__btn { min-width: 120px; }
