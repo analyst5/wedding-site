@@ -23,7 +23,7 @@ window.WEDDING = {
 
   // Endpoint de formulaire (ex. Formspree : "https://formspree.io/f/xxxxxxx").
   // Vide = mode démo (rien n'est envoyé).
-  formEndpoint: "",
+  formEndpoint: "https://script.google.com/macros/s/AKfycbzxvmOoioIPo9Zvla76HIV1-Ns9sFjmkhPBHH_T9mOGytjjHJ-6Trmq3c6bMeTCIamJ8g/exec",
   rsvpDeadline: "2027-01-31",
 
   live: {

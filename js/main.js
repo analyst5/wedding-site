@@ -159,12 +159,12 @@
         status.textContent = t("rsvp.demo");
         status.classList.add("ok");
       } else {
-        const res = await fetch(W.formEndpoint, {
+        await fetch(W.formEndpoint, {
           method: "POST",
-          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain" },
           body: JSON.stringify(data),
         });
-        if (!res.ok) throw new Error(res.status);
         status.textContent = t("rsvp.ok");
         status.classList.add("ok");
         form.reset();
